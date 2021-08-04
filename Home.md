@@ -4,4 +4,13 @@
 
 ![](https://github.com/cpeibrahem/Task1/blob/main/image/Slide3.JPG)
 
+![](https://github.com/cpeibrahem/Task1/blob/main/image/Slide4.JPG)
+
+
+![](https://github.com/cpeibrahem/Task1/blob/main/image/Slide5.JPG)
+
+
+![](https://github.com/cpeibrahem/Task1/blob/main/image/Slide6.JPG)
+
+![](https://github.com/cpeibrahem/Task1/blob/main/image/Slide7.JPG)
 
